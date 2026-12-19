@@ -12,6 +12,6 @@ A parking desk operator can create slots, check a vehicle in, calculate the fee 
 
 Can a classifier score 70% accuracy and still miss every attack? In this college project, I compare two training approaches on synthetic traffic. A majority-class baseline and attack recall show why accuracy alone can mislead.
 
-The project includes a reproducible example, six automated tests and a GitHub Actions workflow. The synthetic labels are random, so the results illustrate evaluation pitfalls.
+Try the offline threshold lab to explore missed attacks and false alarms. Nine Python tests and mobile and desktop browser checks run in GitHub Actions. The synthetic labels are random, so the results illustrate evaluation pitfalls.
 
-[View the comparison chart](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/blob/main/docs/example.png) · [Explore the tests](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/tree/main/tests)
+[Download the interactive lab](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/raw/refs/heads/main/docs/index.html) · [View the comparison chart](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/blob/main/docs/example.png) · [Explore the tests](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/tree/main/tests)
