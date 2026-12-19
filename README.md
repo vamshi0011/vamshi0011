@@ -24,8 +24,8 @@ A parking desk operator can create slots, check a vehicle in, calculate the fee 
 
 ## [Intrusion detection experiments](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management)
 
-Can a classifier score 70% accuracy and still miss every attack? In this college project, I compare two training approaches on synthetic traffic. A majority-class baseline and attack recall show why accuracy alone can mislead.
+Can a classifier score 70.5% accuracy and still miss every attack? In this college project, I compare two training approaches on synthetic traffic. A majority-class baseline and attack recall show why accuracy alone can mislead.
 
-Try the offline threshold lab to explore missed attacks and false alarms. Nine Python tests and mobile and desktop browser checks run in GitHub Actions. The synthetic labels are random, so the results illustrate evaluation pitfalls.
+[Try Threshold Lab in your browser](https://vamshi0011.github.io/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/) to compare missed attacks and false alarms at two cutoffs. Download aggregate results as a CSV. Nine Python tests and mobile and desktop browser checks run in GitHub Actions. The synthetic labels are random, so the results illustrate evaluation pitfalls.
 
 [Download the interactive lab](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/raw/refs/heads/main/docs/index.html) · [View the comparison chart](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/blob/main/docs/example.png) · [Explore the tests](https://github.com/vamshi0011/Deep-Learning-Based-Intrusion-Detection-in-Cloud-Services-for-Resilience-Management/tree/main/tests)
