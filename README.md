@@ -1,6 +1,20 @@
 # Vamshi Badugu
 
-I build full-stack applications in Java and React and use Python to explore how machine learning models behave. Two projects show how I approach those problems.
+I build tools for checking data and documentation, full-stack applications in Java and React, and machine learning experiments in Python.
+
+## Open-source tools
+
+### [CSV Preflight](https://github.com/vamshi0011/csv-preflight)
+
+Check CSV files for duplicate rows, missing values and inconsistent columns before an import. The browser processes files locally and exports a report with line numbers, without copying cell values into it.
+
+[Try the live app](https://vamshi0011.github.io/csv-preflight/) · [View sample orders](https://github.com/vamshi0011/csv-preflight/blob/main/examples/orders.csv)
+
+### [DocPath Check](https://github.com/vamshi0011/docpath-check)
+
+Find broken local links, missing images and incorrect heading anchors in Markdown. The Python command runs offline and can check documentation in GitHub Actions.
+
+[Quick start](https://github.com/vamshi0011/docpath-check#quick-start) · [Try a broken link](https://github.com/vamshi0011/docpath-check/blob/main/examples/guide.md#try-a-failure)
 
 ## [Smart Parking Management System](https://github.com/vamshi0011/smart-parking-management-system)
 
